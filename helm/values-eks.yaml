@@ -1,0 +1,13 @@
+# Overrides for Online Boutique on EKS. The deploy step passes the Redis endpoint,
+# the ECR prefix and the image tag with --set, so none of them appear here.
+cartDatabase:
+  type: redis
+  inClusterRedis:
+    create: false # the cart uses ElastiCache instead
+
+frontend:
+  externalService: false # the ALB replaces the LoadBalancer Service
+  platform: aws
+
+loadGenerator:
+  create: true

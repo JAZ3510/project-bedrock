@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+.terraform-emulator/
+*.tfstate
+*.tfstate.*
+emulator.tfstate*
+emulator_override.tf
+tfplan
+crash.log
+# Secrets - never commit
+*.pem
+*.csv
+dev-credentials.txt
+grader-credentials.txt
+.env
