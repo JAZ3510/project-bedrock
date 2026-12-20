@@ -3,5 +3,5 @@
   "full_name": "Ifeanyi Iwuala",
   "aws_account_id": "626574074911",
   "github_repo": "https://github.com/JAZ3510/project-bedrock",
-  "store_url": "http://REPLACE-WITH-ALB-HOSTNAME"
+  "store_url": "http://k8s-onlinebo-boutique-acadca723c-1799764243.us-east-1.elb.amazonaws.com"
 }
